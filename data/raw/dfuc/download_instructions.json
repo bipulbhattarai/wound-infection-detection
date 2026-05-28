@@ -1,0 +1,8 @@
+{
+  "dataset": "DFUC2021",
+  "url": "https://dfu-challenge.github.io/",
+  "images": 2000,
+  "labels": "binary infection classification",
+  "access": "registration required",
+  "local_path": "data/raw/dfuc"
+}

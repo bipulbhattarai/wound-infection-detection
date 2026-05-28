@@ -1,0 +1,21 @@
+{
+  "img_size": 224,
+  "batch_size": 32,
+  "device": "mps",
+  "n_train": 480,
+  "n_val": 69,
+  "n_test": 137,
+  "n_total": 686,
+  "class_weights": {
+    "1": 2.623,
+    "0": 0.398,
+    "2": 9.4118
+  },
+  "train_class_dist": {
+    "Medium": 61,
+    "Low": 402,
+    "High": 17
+  },
+  "brs_mean": 0.2316,
+  "brs_std": 0.2236
+}

@@ -1,0 +1,2 @@
+https://www.medetec.co.uk/files/medetec-image-databases.html
+Extract to: data/raw/medetec/

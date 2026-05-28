@@ -1,0 +1,11 @@
+{
+  "phase1_best_val_acc": 0.9967,
+  "phase2_best_val_f1": 0.8645,
+  "phase2_best_epoch": 27,
+  "test_weighted_f1": 0.8154,
+  "test_macro_f1": 0.7011,
+  "test_accuracy": 0.7883,
+  "test_elevated_recall": 0.85,
+  "pretrain_images": 8972,
+  "finetune_images": 480
+}

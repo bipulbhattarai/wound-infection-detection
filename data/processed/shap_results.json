@@ -1,0 +1,34 @@
+{
+  "brs_features": [
+    "biofilm_risk_score",
+    "exudate_score",
+    "erythema_score",
+    "edema_score",
+    "healing_score",
+    "closure_score",
+    "location_score"
+  ],
+  "mean_abs_shap": {
+    "biofilm_risk_score": 0.359247,
+    "exudate_score": 0.012352,
+    "erythema_score": 0.103819,
+    "edema_score": 0.051313,
+    "healing_score": 0.00312,
+    "closure_score": 0.007591,
+    "location_score": 0.006347
+  },
+  "feature_ranking": [
+    "biofilm_risk_score",
+    "erythema_score",
+    "edema_score",
+    "exudate_score",
+    "closure_score",
+    "location_score",
+    "healing_score"
+  ],
+  "f1_with_brs": 0.8154,
+  "f1_without_brs": 0.8156,
+  "delta_f1": -0.0001,
+  "mean_prob_delta": 0.15,
+  "brs_prob_corr": 0.9468
+}

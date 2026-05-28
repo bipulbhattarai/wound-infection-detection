@@ -1,0 +1,8 @@
+{
+  "dataset": "FUSeg",
+  "url": "https://fusc.grand-challenge.org/",
+  "images": 1210,
+  "labels": "pixel-wise segmentation masks",
+  "access": "free registration required",
+  "local_path": "data/raw/fuseg"
+}
